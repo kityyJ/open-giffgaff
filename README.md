@@ -50,8 +50,8 @@ open-giffgaff/
 3. 在 **Build and deployment** 中选择 **Deploy from a branch**，设置分支为 `main`、目录为 `/ (root)` 并保存。
 4. 部署完成后，通过 GitHub Pages 提供的地址访问页面。
 
-对于当前仓库，若已启用 Pages，预期地址为：
-`https://kityyJ.github.io/open-giffgaff/`
+对于当前仓库，已通过根目录的 `CNAME` 文件绑定自定义域名：
+`https://bh.jia.nz/`
 
 ### Cloudflare Pages
 
